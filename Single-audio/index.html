@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="play-bar">
+            <input
+                type="range"
+                id="progress"
+                value="0"
+                min="0"
+                max="100" />
+
+            <audio id="audio"></audio>
+            <div class="main-control">
+                <button id="play-btn">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+                <button id="pause-btn" class="hidden">
+                    <i class="fa-solid fa-pause"></i>
+                </button>
+
+                <div class="times">
+                    <span id="current">0:00</span> /
+                    <span id="duration">0:00</span>
+                </div>
+
+                <div class="volume-control">
+                    <input
+                    type="range"
+                    id="volume"
+                    min="0"
+                    max="100"
+                    value="100" />
+                    <i class="fa-solid fa-volume-high"></i>
+                </div>
+                
+            </div>
+        </div>
+        <script src="./main.js"></script>
+    </body>
+</html>

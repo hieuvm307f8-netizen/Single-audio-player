@@ -1,0 +1,61 @@
+button {
+  border: none;
+  color: white;
+  padding: 15px 10px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: transparent;
+}
+
+.play-bar {
+  width: 100%;
+  background-color: #f3f3f3;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-top: 20px;
+  background-color: black;
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  left: 0;
+}
+
+#pause-btn.hidden {
+  display: none;
+}
+
+#progress {
+  width: 100%;
+  height: 10px;
+  -webkit-appearance: none;
+  appearance: none;
+  top: -2px;
+}
+
+.show {
+  display: none;
+}
+
+.times {
+  color: white;
+  margin-left: 10px;
+}
+
+.main-control {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.volume-control {
+  display: flex;
+}
+
+.fa-volume-high {
+  width: 100px;
+  color: #fff;
+}
